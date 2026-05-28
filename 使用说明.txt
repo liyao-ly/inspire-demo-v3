@@ -1,0 +1,31 @@
+灵感库 Demo v3 — 离线分享包
+============================================
+
+【如何打开】
+1. 解压整个文件夹（请勿只复制 index.html，必须保留 repo-v3、images-v3、icons-v3 等子文件夹）
+2. 双击 index.html，即可在浏览器中打开演示
+
+【推荐浏览器】
+Chrome、Edge、Safari 均可。若页面空白，请确认文件夹结构完整。
+
+【文件夹说明】
+- index.html                  主页面（入口）
+- inspire-demo-v3.js          交互逻辑
+- inspire-demo-v3.css         基础样式
+- inspire-demo-v3-generate.css AI 发现 / 画布样式
+- inspire-demo-v3-overlay.css   浮层样式
+- inspire-demo-v3.config.js     文案与配置
+- inspire-demo-v3-icons.js      图标配置
+- repo-v3/                    灵感图片数据
+- images-v3/                  界面配图与演示素材
+- icons-v3/                   图标资源
+
+【注意事项】
+- 请保持 index.html 与各资源文件夹在同一目录下，不要单独移动某个文件
+- 部分示例图来自 CDN 或互联网，离线环境下可能无法显示（不影响主要功能）
+- 「源文件下载」等涉及本地文件的交互，直接双击打开时可能受限
+
+【推荐：本地服务器方式（体验更完整）】
+若已安装 Python，在本文件夹内打开终端，执行：
+  python3 -m http.server 8080
+然后在浏览器访问：http://localhost:8080/

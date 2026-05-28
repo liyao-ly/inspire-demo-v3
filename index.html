@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>灵感库 v3</title>
+<link rel="stylesheet" href="inspire-demo-v3.css">
+<link rel="stylesheet" href="inspire-demo-v3-generate.css">
+<link rel="stylesheet" href="inspire-demo-v3-overlay.css">
+<!-- REPO_MANIFEST_START -->
+<script src="repo-v3/manifest.js?v=1779793779"></script>
+<!-- REPO_MANIFEST_END -->
+</head>
+<body>
+<div class="app">
+  <nav class="top-nav">
+    <div class="nav-left">
+      <div class="nav-tabs">
+        <button class="nav-tab active" onclick="switchTab('inspire')">推荐</button>
+        <button class="nav-tab" onclick="switchTab('generate')">AI发现</button>
+        <button class="nav-tab" onclick="switchTab('project')">项目</button>
+        <button class="nav-tab" onclick="switchTab('collection')">收藏</button>
+      </div>
+    </div>
+  </nav>
+  <div class="main">
+    <div class="content" id="contentArea"></div>
+    <div class="ai-panel" id="aiPanel">
+      <div class="ai-panel-inner">
+        <div class="ai-chat-head" id="aiChatHead" hidden>
+          <span class="ai-chat-head-title" id="aiChatHeadTitle">新对话</span>
+          <button type="button" class="ai-chat-head-history" id="aiChatHistoryBtn" onclick="toggleChatHistory()" aria-label="历史对话"></button>
+        </div>
+        <div class="chat-history-popover" id="chatHistoryPopover" hidden>
+          <div class="chat-history-head">历史对话</div>
+          <div class="chat-history-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            <input type="text" id="chatHistorySearch" placeholder="请输入搜索关键词" oninput="filterChatHistory(this.value)">
+          </div>
+          <div class="chat-history-list" id="chatHistoryList"></div>
+        </div>
+        <div class="ai-chat" id="aiChat"></div>
+        <div id="generatePanel"></div>
+        <div class="ai-input-area">
+          <div class="ai-quick-hints" id="aiQuickHints"></div>
+          <div class="ai-input-glow">
+            <div class="ai-input-box">
+              <div class="ai-input-text-wrap">
+                <div class="ai-input-ph-cycle" id="aiInputPhCycle" aria-hidden="true"><span class="ai-input-ph-cursor" aria-hidden="true"></span><span class="ai-input-ph-text" id="aiInputPhText"></span></div>
+                <textarea placeholder="说说你的想法..." rows="1" id="aiInput" onkeydown="onInputKey(event)"></textarea>
+              </div>
+              <div class="ai-input-bottom">
+                <div class="ai-input-tools"></div>
+                <div class="ai-input-actions">
+                  <button class="ai-send" onclick="sendMsg()" id="aiSendBtn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3L8 13M8 3L4 7M8 3L12 7" stroke="#70809a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="detail-overlay" id="detailOverlay" hidden></div>
+<script src="inspire-demo-v3.config.js"></script>
+<script src="inspire-demo-v3-icons.js"></script>
+<script src="inspire-demo-v3.js"></script>
+</body>
+</html>
